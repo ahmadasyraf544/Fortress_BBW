@@ -1,0 +1,9 @@
+Container Ship
+Tanker
+Cargo
+Passenger Ferry
+Yacht
+Speedboat
+Fishing Boat
+Military_Local
+Military_Foreign
